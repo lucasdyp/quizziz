@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quiz: HTML / CSS / JavaScript</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Quiz sobre HTML, CSS e JavaScript</h1>
+
+    <div id="quiz">
+      <p id="pergunta" class="pergunta"></p>
+
+      <button id="op1" class="opcao" onclick="responder(0)"></button>
+      <button id="op2" class="opcao" onclick="responder(1)"></button>
+      <button id="op3" class="opcao" onclick="responder(2)"></button>
+    </div>
+
+    <div id="resultado" class="resultado" style="display:none;"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
